@@ -4,7 +4,7 @@ import { ExternalLink, PageIntro, Section } from '@/components/page-intro'
 import { LINKS } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Governança: CIG, Comissões e PGIDE',
+  title: 'Conselho de Inovação: CIG, Comissões e PGIDE',
   description:
     'Composição paritária do Conselho de Inovação de Gramado (CIG), Diretoria, Comissões temáticas e os 7 eixos do PGIDE 2026–2035.',
 }
@@ -40,8 +40,8 @@ export default function GovernancaPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Governança"
-        title="Conselho (CIG), Comissões e PGIDE"
+        eyebrow="Conselho de Inovação"
+        title="Conselho de Inovação (CIG), Comissões e PGIDE"
         description="O Conselho de Inovação de Gramado reúne, de forma paritária, governo, academia, setor produtivo e sociedade civil — a Quádrupla Hélice — para orientar a política de inovação do município."
       >
         <ExternalLink
@@ -97,7 +97,7 @@ export default function GovernancaPage() {
 
       <Section
         title="Os 7 Eixos do PGIDE 2026–2035"
-        description="Plano de Gestão da Inovação e Desenvolvimento Econômico: o roteiro de longo prazo do ecossistema."
+        description="Plano Geral de Inovação e Desenvolvimento Estratégico: o roteiro de longo prazo do ecossistema."
       >
         <ol className="grid gap-3 md:grid-cols-2">
           {PGIDE_AXES.map((axis, i) => (
