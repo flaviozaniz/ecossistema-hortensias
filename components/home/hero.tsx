@@ -18,38 +18,38 @@ const RESILIENCE = [
 export function Hero() {
   return (
     <section className="relative overflow-hidden border-b bg-card">
-      <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 py-8 md:px-6 md:py-12 lg:grid-cols-[1.4fr_0.9fr]">
-        <div className="flex flex-col gap-4">
+      <div className="mx-auto grid max-w-7xl items-center gap-6 px-4 pt-3 pb-6 md:px-6 md:pt-4 md:pb-8 lg:grid-cols-[1.45fr_0.85fr]">
+        <div className="flex flex-col gap-2.5">
           <p className="text-xs font-semibold tracking-wide text-ruby uppercase md:text-sm">
             Ecossistema Região das Hortênsias · Serra Gaúcha · RS
           </p>
-          <h1 className="text-2xl leading-[1.12] font-extrabold tracking-tight text-balance sm:text-3xl lg:text-[2.35rem]">
+          <h1 className="text-xl leading-[1.12] font-extrabold tracking-tight text-balance sm:text-2xl lg:text-[2.05rem]">
             Um ecossistema completo em crescimento: tecnologia, inovação, startups, academia, economia criativa e audiovisual fortalecendo uma nova matriz econômica — sem abandonar nossas origens e tradições.
           </h1>
-          <p className="max-w-2xl text-sm leading-relaxed text-pretty text-muted-foreground md:text-base">
+          <p className="max-w-2xl text-sm leading-snug text-pretty text-muted-foreground md:text-[0.95rem]">
             Conectamos startups, empresas de base tecnológica, universidades e gestão pública para gerar
             receita o ano inteiro, superar a sazonalidade e proteger a região contra crises climáticas,
             bloqueios viários e pandemias, valorizando o turismo e a cultura que nos trouxeram até aqui.
           </p>
-          <ul className="flex flex-col gap-1.5 text-xs md:text-sm">
+          <ul className="flex flex-col gap-1 text-xs md:text-sm">
             {RESILIENCE.map((item) => (
-              <li key={item} className="flex items-center gap-2.5">
-                <span aria-hidden="true" className="facet size-2.5 shrink-0 bg-ruby" />
+              <li key={item} className="flex items-center gap-2">
+                <span aria-hidden="true" className="facet size-2 shrink-0 bg-ruby" />
                 {item}
               </li>
             ))}
           </ul>
-          <div className="flex flex-col gap-3 pt-1 sm:flex-row">
+          <div className="flex flex-col gap-2.5 pt-1 sm:flex-row">
             <Link
               href="/projetos"
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+              className="inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
             >
               Explorar Projetos e Leis
               <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
             <ExternalLink
               href={LINKS.sandboxProposal}
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-primary/30 px-5 text-sm font-semibold text-primary transition-colors hover:bg-secondary"
+              className="inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-primary/30 px-5 text-sm font-semibold text-primary transition-colors hover:bg-secondary"
             >
               Propor Teste no Sandbox
               <ArrowUpRight className="size-4" aria-hidden="true" />
@@ -57,11 +57,11 @@ export function Hero() {
           </div>
         </div>
 
-        <div aria-hidden="true" className="relative mx-auto hidden h-72 w-full max-w-sm items-center justify-center lg:flex lg:h-80">
+        <div aria-hidden="true" className="relative mx-auto hidden h-64 w-full max-w-sm items-center justify-center lg:flex lg:h-72">
           {PILLARS.map((p, i) => (
             <div
               key={p.label}
-              className={`facet absolute flex h-full w-32 items-end justify-center pb-12 xl:w-36 ${p.tone} animate-in fade-in slide-in-from-bottom-6 fill-mode-both duration-700`}
+              className={`facet absolute flex h-full w-28 items-end justify-center pb-10 xl:w-32 ${p.tone} animate-in fade-in slide-in-from-bottom-6 fill-mode-both duration-700`}
               style={{ left: `${8 + i * 26}%`, animationDelay: `${i * 150}ms`, opacity: 1 - i * 0.04 }}
             >
               <span className="font-heading text-xs font-bold tracking-widest uppercase [writing-mode:vertical-rl] rotate-180">
