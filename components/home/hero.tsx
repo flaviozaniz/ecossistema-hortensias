@@ -10,9 +10,9 @@ const PILLARS = [
 ]
 
 const RESILIENCE = [
+  'Atração de startups e empresas de base tecnológica (EBTs)',
   'Receitas o ano todo, além da alta temporada',
-  'Proteção contra crises climáticas e bloqueios viários',
-  'Complementa e fortalece o turismo',
+  'Resiliência econômica que fortalece e complementa o turismo',
 ]
 
 export function Hero() {
@@ -21,15 +21,15 @@ export function Hero() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 md:px-6 md:py-24 lg:grid-cols-[1.3fr_1fr]">
         <div className="flex flex-col gap-7">
           <p className="text-sm font-semibold tracking-wide text-ruby uppercase">
-            Serra Gaúcha · RS · Região das Hortênsias
+            Região das Hortênsias · Serra Gaúcha · RS
           </p>
           <h1 className="text-4xl leading-[1.05] font-extrabold tracking-tight text-balance md:text-6xl">
-            Uma nova matriz econômica para a Serra, que gera valor em todas as estações.
+            Tecnologia, inovação e economia criativa para fortalecer o turismo e blindar nossa economia.
           </h1>
           <p className="max-w-2xl text-lg leading-relaxed text-pretty text-muted-foreground">
-            O Ecossistema Região das Hortênsias constrói uma economia de tecnologia, conhecimento e economia
-            criativa — para combater a sazonalidade, proteger a região contra crises climáticas e bloqueios
-            viários, e fortalecer o turismo que nos trouxe até aqui.
+            Conectamos startups, empresas de base tecnológica, universidades e gestão pública em uma nova
+            matriz econômica — gerando receita o ano inteiro, superando a sazonalidade e protegendo a região
+            contra crises climáticas, bloqueios viários e pandemias.
           </p>
           <ul className="flex flex-col gap-2 text-sm">
             {RESILIENCE.map((item) => (
