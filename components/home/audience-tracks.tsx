@@ -23,9 +23,9 @@ const TRACKS = [
     icon: Landmark,
     audience: 'Gestão Pública e Cidadãos',
     title: 'Acompanhe leis, conselhos e indicadores',
-    points: ['Transparência de leis e decretos', 'Onde cada projeto está tramitando', 'Governança paritária do CIG'],
+    points: ['Transparência de leis e decretos', 'Onde cada projeto está tramitando', 'Composição paritária do CIG'],
     href: '/governanca',
-    cta: 'Ver governança',
+    cta: 'Conhecer o Conselho de Inovação',
   },
 ]
 
