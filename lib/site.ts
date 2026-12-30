@@ -12,5 +12,5 @@ export const NAV_ITEMS = [
   { href: '/projetos', label: 'Projetos e Leis' },
   { href: '/programas/sandbox', label: 'Sandbox' },
   { href: '/programas/mobilidade-aerea', label: 'Mobilidade Aérea' },
-  { href: '/governanca', label: 'Governança' },
+  { href: '/governanca', label: 'Conselho de Inovação' },
 ] as const
