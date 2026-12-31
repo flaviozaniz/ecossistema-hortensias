@@ -1,19 +1,21 @@
 import Link from 'next/link'
-import { ArrowRight, ArrowUpRight } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, ChevronDown } from 'lucide-react'
 import { ExternalLink } from '@/components/page-intro'
 import { LINKS } from '@/lib/site'
 
 const PILLARS = [
-  { label: 'Tecnologia', tone: 'bg-ruby text-ruby-foreground' },
-  { label: 'Conhecimento', tone: 'bg-primary text-primary-foreground' },
-  { label: 'Economia Criativa', tone: 'bg-lavender text-foreground' },
+  { label: 'Inovação', tone: 'bg-ruby text-ruby-foreground' },
+  { label: 'Ciência', tone: 'bg-primary text-primary-foreground' },
+  { label: 'Tecnologia', tone: 'bg-lavender text-foreground' },
 ]
 
 const RESILIENCE = [
   'Atração de startups e empresas de base tecnológica (EBTs)',
-  'Receitas o ano todo, além da alta temporada',
+  'Receita recorrente o ano todo, além da alta temporada',
   'Resiliência econômica que fortalece e complementa o turismo',
 ]
+
+const PROFILES = ['Empresa local', 'Startup ou EBT', 'Universidade', 'Poder público']
 
 export function Hero() {
   return (
@@ -23,13 +25,13 @@ export function Hero() {
           <p className="text-xs font-semibold tracking-wide text-ruby uppercase md:text-sm">
             Ecossistema Região das Hortênsias · Serra Gaúcha · RS
           </p>
-          <h1 className="text-xl leading-[1.12] font-extrabold tracking-tight text-balance sm:text-2xl lg:text-[2.05rem]">
-            Um ecossistema completo em crescimento: tecnologia, inovação, startups, academia, economia criativa e audiovisual fortalecendo uma nova matriz econômica — sem abandonar nossas origens e tradições.
+          <h1 className="text-xl leading-[1.12] font-extrabold tracking-tight text-balance sm:text-3xl lg:text-[2.6rem]">
+            Uma nova economia para a Serra Gaúcha, <span className="text-ruby">o ano inteiro</span>
           </h1>
           <p className="max-w-2xl text-sm leading-snug text-pretty text-muted-foreground md:text-[0.95rem]">
-            Conectamos startups, empresas de base tecnológica, universidades e gestão pública para gerar
-            receita o ano inteiro, superar a sazonalidade e proteger a região contra crises climáticas,
-            bloqueios viários e pandemias, valorizando o turismo e a cultura que nos trouxeram até aqui.
+            Tecnologia, conhecimento e economia criativa se somam ao turismo e à cultura que nos trouxeram
+            até aqui, gerando receita em todas as estações e protegendo a região contra crises climáticas,
+            bloqueios viários e pandemias.
           </p>
           <ul className="flex flex-col gap-1 text-xs md:text-sm">
             {RESILIENCE.map((item) => (
@@ -71,6 +73,24 @@ export function Hero() {
           ))}
         </div>
       </div>
+
+      <nav aria-label="Por onde começar" className="mx-auto flex max-w-7xl flex-col items-center gap-2 border-t px-4 py-3 md:px-6">
+        <p className="text-sm font-semibold">Qual é o seu caminho no ecossistema?</p>
+        <div className="flex flex-wrap justify-center gap-2">
+          {PROFILES.map((p) => (
+            <a
+              key={p}
+              href="#por-onde-comecar"
+              className="rounded-full border border-primary/30 px-4 py-1.5 text-xs font-semibold text-primary transition-colors hover:bg-secondary md:text-sm"
+            >
+              {p}
+            </a>
+          ))}
+        </div>
+        <a href="#por-onde-comecar" aria-label="Rolar até Por onde começar" className="text-ruby">
+          <ChevronDown className="size-6 motion-safe:animate-bounce" aria-hidden="true" />
+        </a>
+      </nav>
     </section>
   )
 }
