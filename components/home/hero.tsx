@@ -25,13 +25,13 @@ export function Hero() {
           <p className="text-xs font-semibold tracking-wide text-ruby uppercase md:text-sm">
             Ecossistema Região das Hortênsias · Serra Gaúcha · RS
           </p>
-          <h1 className="text-xl leading-[1.12] font-extrabold tracking-tight text-balance sm:text-3xl lg:text-[2.6rem]">
-            Uma nova economia para a Serra Gaúcha, <span className="text-ruby">o ano inteiro</span>
+          <h1 className="text-xl leading-[1.12] font-extrabold tracking-tight text-balance sm:text-3xl lg:text-[2.2rem]">
+            Inovação, tecnologia e conexões que atraem startups, empresas de base tecnológica e investimentos: <span className="text-ruby">uma nova economia para a Serra Gaúcha, o ano inteiro</span>
           </h1>
           <p className="max-w-2xl text-sm leading-snug text-pretty text-muted-foreground md:text-[0.95rem]">
-            Tecnologia, conhecimento e economia criativa se somam ao turismo e à cultura que nos trouxeram
-            até aqui, gerando receita em todas as estações e protegendo a região contra crises climáticas,
-            bloqueios viários e pandemias.
+            Tecnologia, ciência e economia criativa se somam ao turismo, mantendo as tradições, gerando
+            receita em todas as estações e protegendo a região contra crises climáticas, bloqueios viários e
+            pandemias.
           </p>
           <ul className="flex flex-col gap-1 text-xs md:text-sm">
             {RESILIENCE.map((item) => (
@@ -63,7 +63,7 @@ export function Hero() {
           {PILLARS.map((p, i) => (
             <div
               key={p.label}
-              className={`facet absolute flex h-full w-28 items-end justify-center pb-10 xl:w-32 ${p.tone} animate-in fade-in slide-in-from-bottom-6 fill-mode-both duration-700`}
+              className={`facet absolute flex h-full w-28 items-center justify-center xl:w-32 ${p.tone} animate-in fade-in slide-in-from-bottom-6 fill-mode-both duration-700`}
               style={{ left: `${8 + i * 26}%`, animationDelay: `${i * 150}ms`, opacity: 1 - i * 0.04 }}
             >
               <span className="font-heading text-xs font-bold tracking-widest uppercase [writing-mode:vertical-rl] rotate-180">

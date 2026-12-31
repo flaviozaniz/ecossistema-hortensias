@@ -13,9 +13,9 @@ const TRACKS = [
   },
   {
     icon: Rocket,
-    audience: 'Startups e Empresas de Fora',
+    audience: 'Startups e Empresas de Base Tecnológica de Fora',
     title: 'Teste sua solução em uma vitrine turística real',
-    points: ['Milhões de visitantes por ano como vitrine', 'Qualidade de vida para atrair talentos', 'Testes reais via Sandbox Regulatório', 'Aberto a empresas estrangeiras · International startups welcome'],
+    points: ['Milhões de visitantes por ano como vitrine', 'Qualidade de vida para atrair talentos', 'Testes reais via Sandbox Regulatório', 'Aberto a empresas estrangeiras · International startups welcome', 'Traga seu CNPJ para Gramado'],
     href: '/programas/sandbox',
     cta: 'Conhecer o Sandbox',
   },
@@ -34,6 +34,7 @@ const TRACKS = [
     points: ['Transparência de leis e decretos', 'Onde cada projeto está tramitando', 'Composição do Conselho de Inovação'],
     href: '/governanca',
     cta: 'Conhecer o Conselho de Inovação',
+    extra: { href: '/projetos', label: 'Conhecer Leis e Decretos' },
   },
 ]
 
@@ -47,10 +48,9 @@ export function AudienceTracks() {
     >
       <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
         {TRACKS.map(({ icon: Icon, ...t }) => (
-          <Link
+          <div
             key={t.audience}
-            href={t.href}
-            className="group flex flex-col gap-5 rounded-2xl border bg-card p-6 transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg"
+            className="group relative flex flex-col gap-5 rounded-2xl border bg-card p-6 transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg"
           >
             <div className="flex items-center gap-3">
               <span className="flex size-11 items-center justify-center rounded-xl bg-secondary text-secondary-foreground">
@@ -67,11 +67,19 @@ export function AudienceTracks() {
                 </li>
               ))}
             </ul>
-            <span className="mt-auto inline-flex items-center gap-2 text-sm font-semibold text-primary">
+            <div className="mt-auto flex flex-col items-start gap-3">
+            <Link href={t.href} className="inline-flex items-center gap-2 text-sm font-semibold text-primary after:absolute after:inset-0 after:rounded-2xl">
               {t.cta}
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-            </span>
-          </Link>
+            </Link>
+            {t.extra && (
+              <Link href={t.extra.href} className="relative inline-flex items-center gap-2 text-sm font-semibold text-primary underline underline-offset-4">
+                {t.extra.label}
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            )}
+            </div>
+          </div>
         ))}
       </div>
     </Section>
