@@ -25,14 +25,31 @@ export function Hero() {
           <p className="text-xs font-semibold tracking-wide text-ruby uppercase md:text-sm">
             Ecossistema Região das Hortênsias · Serra Gaúcha · RS
           </p>
-          <h1 className="text-xl leading-[1.12] font-extrabold tracking-tight text-balance sm:text-3xl lg:text-[2.2rem]">
-            Inovação, tecnologia e conexões que atraem startups, empresas de base tecnológica e investimentos: <span className="text-ruby">uma nova economia para a Serra Gaúcha, o ano inteiro</span>
+          <h1 className="text-xl leading-[1.12] font-extrabold tracking-tight text-balance sm:text-2xl lg:text-[1.9rem]">
+            Inovação, tecnologia e conexões, atraindo startups, empresas e investimentos: <span className="text-ruby">uma nova economia, lugar de inovar, investir e crescer o ano inteiro.</span>
           </h1>
           <p className="max-w-2xl text-sm leading-snug text-pretty text-muted-foreground md:text-[0.95rem]">
-            Tecnologia, ciência e economia criativa se somam ao turismo, mantendo as tradições, gerando
-            receita em todas as estações e protegendo a região contra crises climáticas, bloqueios viários e
-            pandemias.
+            Tecnologia, ciência e economia criativa somam forças ao turismo, mantendo as tradições, para gerar
+            renda e receita o ano todo e tornar a região mais preparada para crises climáticas, bloqueios
+            viários e pandemias.
           </p>
+          <nav aria-label="Por onde começar" className="flex flex-col gap-2 rounded-xl border bg-secondary/40 p-3">
+            <a href="#por-onde-comecar" className="flex items-center gap-2 text-sm font-semibold text-ruby">
+              Por onde começar? Escolha o seu caminho
+              <ChevronDown className="size-5 motion-safe:animate-bounce" aria-hidden="true" />
+            </a>
+            <div className="flex flex-wrap gap-2">
+              {PROFILES.map((p) => (
+                <a
+                  key={p}
+                  href="#por-onde-comecar"
+                  className="rounded-full border border-primary/30 bg-card px-3 py-1.5 text-xs font-semibold text-primary transition-colors hover:bg-secondary md:text-sm"
+                >
+                  {p}
+                </a>
+              ))}
+            </div>
+          </nav>
           <ul className="flex flex-col gap-1 text-xs md:text-sm">
             {RESILIENCE.map((item) => (
               <li key={item} className="flex items-center gap-2">
@@ -73,24 +90,6 @@ export function Hero() {
           ))}
         </div>
       </div>
-
-      <nav aria-label="Por onde começar" className="mx-auto flex max-w-7xl flex-col items-center gap-2 border-t px-4 py-3 md:px-6">
-        <p className="text-sm font-semibold">Qual é o seu caminho no ecossistema?</p>
-        <div className="flex flex-wrap justify-center gap-2">
-          {PROFILES.map((p) => (
-            <a
-              key={p}
-              href="#por-onde-comecar"
-              className="rounded-full border border-primary/30 px-4 py-1.5 text-xs font-semibold text-primary transition-colors hover:bg-secondary md:text-sm"
-            >
-              {p}
-            </a>
-          ))}
-        </div>
-        <a href="#por-onde-comecar" aria-label="Rolar até Por onde começar" className="text-ruby">
-          <ChevronDown className="size-6 motion-safe:animate-bounce" aria-hidden="true" />
-        </a>
-      </nav>
     </section>
   )
 }
